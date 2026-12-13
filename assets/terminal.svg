@@ -26,7 +26,7 @@
     <text x="28" y="274" class="l" style="animation-delay:3.8s"><tspan class="c">escola-kurumin/</tspan><tspan x="240" class="g">trilhas de Linux a Kubernetes, com laboratório em cada módulo</tspan></text>
     <text x="28" y="300" class="l" style="animation-delay:4.0s"><tspan class="c">sururu-linux/</tspan><tspan x="240" class="g">distro Debian com Kubernetes e labs que se corrigem sozinhos</tspan></text>
     <text x="28" y="326" class="l" style="animation-delay:4.2s"><tspan class="c">k8s-docs-pt-br/</tspan><tspan x="240" class="g">tradução da documentação oficial do Kubernetes</tspan></text>
-    <text x="28" y="352" class="l" style="animation-delay:4.4s"><tspan class="c">kubestronaut/</tspan><tspan x="240" class="g">LFCS ✔ · CKA em 20/11 → rumo ao Kubestronaut</tspan></text>
+    <text x="28" y="352" class="l" style="animation-delay:4.4s"><tspan class="c">kubestronaut/</tspan><tspan x="240" class="g">LFCS ✔ · CKA em jan/27 → Kubestronaut em fev/27</tspan></text>
 
     <text x="28" y="386" class="l" style="animation-delay:5s"><tspan class="p">tacio@kurumin</tspan><tspan class="d">:~$ </tspan><tspan class="cur c">█</tspan></text>
   </g>
